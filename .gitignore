@@ -1,0 +1,29 @@
+# Dependencies
+node_modules/
+
+# Secrets
+.env
+.env.*
+!.env.example
+
+# Build output
+dist/
+build/
+*.apk
+*.aab
+
+# Logs
+*.log
+
+# Signing keys
+*.jks
+*.keystore
+
+# OS files
+.DS_Store
+Thumbs.db
+
+# Local tool settings
+.claude/settings.local.json
+
+**/.vscode/
