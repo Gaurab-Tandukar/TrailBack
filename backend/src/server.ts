@@ -2,9 +2,6 @@ import { app } from "./app";
 import { connectDB } from "./config/dbConfig";
 import { env } from "./config/env";
 
-import "./models/user.model";
-import "./models/refresh.model";
-
 async function start() {
   await connectDB();
   app.listen(env.port, () => console.log(`API running on port ${env.port}`));
