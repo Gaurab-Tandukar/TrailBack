@@ -15,10 +15,6 @@ if (mongoUri.includes("<") || mongoUri.includes(">")) {
   throw new Error("MONGODB_URI contains placeholder credentials");
 }
 
-if (!jwtAccessSecret) {
-  throw new Error("JWT_ACCESS_SECRET is not configured");
-}
-
 export const env = {
   jwtAccessSecret,
   mongoUri,

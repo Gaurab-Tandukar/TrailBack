@@ -46,14 +46,10 @@ export async function login(req: Request, res: Response) {
   const invalid = { error: "Invalid email or password" };
   const validated = loginSchema.safeParse(req.body);
   if (!validated.success) {
-    return res.status(400).json({ error: "Invalid emain or password" });
+    return res.status(400).json(invalid);
   }
 
-  // console.log(validated);
   const { email, password } = validated.data;
-
-  // console.log(email);
-  // console.log(password);
 
   const user = await User.findOne({ email: email }).select("+passwordHash");
 
