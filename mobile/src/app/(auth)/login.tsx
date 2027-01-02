@@ -59,6 +59,10 @@ export default function Login() {
         onPress={handleLogin}
         disabled={loading}
       />
+      <Button
+        title="Create an account"
+        onPress={() => router.replace("/register")}
+      />
     </View>
   );
 }
