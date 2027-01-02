@@ -5,6 +5,7 @@ import {
   refresh,
   logout,
 } from "../controllers/auth.controller";
+import { protect } from "../middleware/auth";
 
 export const authRoute = Router();
 authRoute.post("/register", register);
